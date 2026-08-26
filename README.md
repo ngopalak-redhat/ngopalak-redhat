@@ -1,6 +1,6 @@
 # Hi there, I'm Neeraj Krishna Gopalakrishna! 👋
 
-I'm a Principal Software Engineer at **Red Hat** based in **Bengaluru**. I specialize in Kubernetes, OpenShift platform engineering, cri-o, Security Profile Operator and low-level container runtime technologies.
+I'm a Senior Principal Software Engineer at **Red Hat** based in **Bengaluru**. I specialize in Kubernetes, OpenShift platform engineering, cri-o, Security Profile Operator and low-level container runtime technologies.
 
 ### 🔧 Technologies & Tools at Red Hat
 * **Languages:** Go (Golang)
